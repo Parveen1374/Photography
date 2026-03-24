@@ -499,7 +499,7 @@ h1, h2, h3, h4, h5, h6 {
                 flex-direction: column;
                 align-items: center;
 
-                h1 {
+                h3 {
                     font-size: 56px;
                     font-family: 'Playfair Display', serif;
                     font-weight: 400;
@@ -1562,8 +1562,8 @@ footer {
         columns: 2 300px;
     }
 
-    .journey-container .journey-content .journey-stats-container .journey-stats h1,
-    .journey-container .journey-content .journey-stats-container .journey-stats h1 span {
+    .journey-container .journey-content .journey-stats-container .journey-stats h3,
+    .journey-container .journey-content .journey-stats-container .journey-stats h3 span {
         font-size: 42px !important;
     }
 }
@@ -1620,8 +1620,8 @@ footer {
 /* ---------- Animations ---------- */
 .reveal {
     opacity: 0;
-    transform: translateY(40px);
-    transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    transform: translateY(15px);
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .reveal.active {
